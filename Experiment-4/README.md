@@ -1,4 +1,4 @@
- EXPERIMENT 04 - Kubernetes Resource Allocation, Scheduling & Load Balancing
+# EXPERIMENT 04 - Kubernetes Resource Allocation, Scheduling & Load Balancing
 
 ## Table of Contents
 
@@ -318,7 +318,7 @@ The screenshots include:
 
 ## 10. Author
 
-Krupa Akki
+MONIKA.M.B
 
 CSE (Artificial Intelligence)
 
