@@ -481,7 +481,30 @@ Thus, the experiment provided practical knowledge of Kubernetes cluster manageme
 
 The following screenshot shows the final Kubernetes output after deleting one NGINX Pod and verifying that Kubernetes automatically created a replacement.
 
-Final Kubernetes Self-Healing Output
+## Screenshots
+
+**Docker-Desktop.png**
+
+![Docker_Desktop.png](1.png)
+
+**Docker hello world.png**
+
+![ Docker hello world.png](2.png)
+
+**Docker Containers.png**
+
+![Docker Containers.png](3.png)
+
+
+**Nginx Browser Output.png**
+
+![Nginx Browser Output.png](4.png)
+
+**Self Healing.png**
+
+![Self Healing.png](5.png)
+
+
 
 ## 19. GitHub Workflow
 
@@ -509,7 +532,7 @@ git push origin main
 
 ## 20. Author
 
-Krupa Akki
+Monika.M.B
 CSE (Artificial Intelligence) Student
 
 
