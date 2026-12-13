@@ -1,4 +1,4 @@
-# Kubernetes Cluster Setup and Deployment using Kind on Windows
+# EXPERIMENT 3 : Kubernetes Cluster Setup and Deployment using Kind on Windows
 
 A practical implementation of a multi-node Kubernetes cluster using Docker Desktop, Kind, and kubectl on Windows. The experiment demonstrates cluster creation, application deployment, service exposure, replica scaling, and Kubernetes self-healing.
 
