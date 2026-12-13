@@ -148,23 +148,30 @@ The Python HTTP server directory listing is displayed, confirming that the Pytho
 
 ### 8.2 Result Screenshots
 
-1. Terraform Configuration
-screenshots/01-terraform-configuration.png
+**Terraform Configuration.png**
 
-2. Terraform Initialization
-screenshots/02-terraform-init.png
+![Terraform Configuration.png](1.png)
 
-3. Terraform Apply Output
-screenshots/03-terraform-apply.png
+** Terraform Initialization.png**
 
-4. Docker Container Verification
-screenshots/04-docker-ps.png
+![ Terraform Initialization.png](2.png)
 
-5. Nginx Browser Output
-screenshots/05-nginx-browser.png
+**Terraform Apply Output.png**
 
-6. Python Browser Output
-screenshots/06-python-browser.png
+![Terraform Apply Output.png](3.png)
+
+**Docker Container Verification.png**
+
+![Docker Container Verification.png](4.png)
+
+**Nginx Browser Output.png**
+
+![Nginx Browser Output.png](5.png)
+
+**Python Browser Output.png**
+
+![Python Browser Output.png](6.png)
+
 
 ### 8.3 Conclusion
 
